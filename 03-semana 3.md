@@ -159,7 +159,7 @@ void loop()
 Con el mismo circuito de dos LEDs, el programa los enciende y apaga al mismo tiempo.
 
 <video muted controls width="600">
-  <source src="{{ '/assets/img/03-videos/practica07-converted.mp4' | relative_url }}" type="video/mp4">
+  <source src="{{ '/assets/img/03-videos/practica06-converted.mp4' | relative_url }}" type="video/mp4">
 </video>
 
 ```cpp
@@ -667,7 +667,7 @@ void loop()
 Se agregó un segundo servomotor y ambos se mueven con un solo potenciómetro.
 
 <video muted controls width="600">
-  <source src="{{ '/assets/img/03-videos/practica19_2-converted.mp4' | relative_url }}" type="video/mp4">
+  <source src="{{ 'assets/img/03-videos/practica19_2-converted.mp4' | relative_url }}" type="video/mp4">
 </video>
 
 ```cpp

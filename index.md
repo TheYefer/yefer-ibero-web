@@ -16,4 +16,5 @@ Contenido:
 - [**5. Cubo MDF -**](04-Cubo MDF.md)
 - [**6. Brazo Robotico -**](05-Brazo Robotico.md)
 - [**7. Juego -**](06-Juego.md)
-
+- [**8. Impresión 3D -**](07-Impresión 3D.md)
+- [**08. CNC -**](08-CNC.md)

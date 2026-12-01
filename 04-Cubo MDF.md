@@ -25,6 +25,10 @@ Lámina de MDF de 3 mm, cortadora láser y computadora con el software de diseñ
 ## Diseño
 
 Se dibujaron las seis caras del cubo en solidwork teniendo en cuenta que la lamina de MDF tiene un grosor de 3 mm. Cada cara lleva pestañas y ranuras que se ajustan con las de las caras vecinas. Para que las piezas encajen bien.
+_______________________________________________________
+
+![Cubo 4 en SolidWorks](assets/Cubo/cubo7.png){: width="500"}
+_______________________________________________________
 
 ![Cubo 5 en SolidWorks](assets/Cubo/cubo5.png){: width="500"}
 
