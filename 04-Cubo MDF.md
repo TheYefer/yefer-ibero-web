@@ -43,7 +43,9 @@ El diseño se exportó en DXF para convertirse en pdf y se separaron las líneas
 ## Corte
 
 Se colocó la lámina en la máquina, se ajustaron la potencia y la velocidad según el material y se cortaron las seis piezas. La potencia fue al maximo con una velocidad de 125.
-
+<video muted controls width="600">
+  <source src="{{ 'assets/img/01-publicar/Brazos piezas MDF/cortadoralaser.mp4' | relative_url }}" type="video/mp4">
+</video>
 ---
 
 ## Ensamble

@@ -98,6 +98,18 @@ void loop() {
   delay(15);
 }
 ```
+### Diseño
+
+Se diseñaron los cortes de MDF en SolidWorks con las medidas justas para lo que se iba a utilizar en la elaboración del brazo.
+## --------------------------------------------
+
+![Figura 1 — GitHub](assets/img/01-publicar/Brazos piezas MDF/Fots/diseñobrazo.png){: width="500"}
+
+## --------------------------------------------
+<video muted controls width="600">
+
+  <source src="{{ 'assets/img/01-publicar/Brazos piezas MDF/brazo.mp4' | relative_url }}" type="video/mp4">
+</video>
 
 ### Construcción
 
