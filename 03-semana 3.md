@@ -472,7 +472,7 @@ void loop()
 
 ### Práctica 15
 
-Se hizo un contador con varios LEDs. Cada vez que presionas el botón se enciende un LED más, y al llegar al máximo se reinicia.
+Se hizo un contador con varios LEDs. Cada v                                                                                                           ez que presionas el botón se enciende un LED más, y al llegar al máximo se reinicia.
 
 <video muted controls width="600">
   <source src="{{ '/assets/img/03-videos/practica16-converted.mp4' | relative_url }}" type="video/mp4">

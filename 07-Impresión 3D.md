@@ -92,39 +92,18 @@ Después de imprimir se retiraron los soportes para revisar el acabado de la fig
 
 ## 4. Resultados finales
 
-### Pez
+### Pez, pulpo Bambu y pulpo creality
 
-![Fidget toys ](assets/img/07-impresion3d/fidgetsillossimagen.jpeg)
+![Pez](assets/img/01-publicar/Brazos piezas MDF/Fots/pulpoypez.jpg)
 
-
-### Pulpo Bambu Lab
-
-![Darth Vader terminado](assets/img/07-impresion3d/figuritagrande.jpeg)
-
-### Pulpo Creality CR-10 SE
-
-![Darth Vader terminado](assets/img/07-impresion3d/figuritagrande.jpeg)
-
----
-
-## 5. Videos
-
-- [Impresión en Creality CR-10 SE](assets/videos/07-impresio3d/videocrealitylabdemario.mp4).
-- [Movimiento de los fidget toys](assets/videos/07-impresio3d/fidgettoy.mp4).
 
 ---
 
 ## Conclusión
 
-Esta práctica me ayudó a entender cómo pasar de un diseño digital a una pieza impresa. En Fusion trabajé con bocetos, extrusiones y patrones, mientras que con MakerLab pude generar una figura a partir de una imagen usando IA.
+Esta práctica ayuda a entender cómo pasar de un diseño digital a una pieza impresa. Usando IA y una imagen de referencia puedes crear diseños en 3D basados en la imagen de referencias.
 
-También fue importante considerar la separación entre las piezas móviles y el uso de soportes. La comparación de las impresiones permitió identificar cuál tuvo mejor acabado, menor tiempo y mejor movimiento de las piezas.
-
-## Referencias
-
-- [Tutorial del fidget toy](https://www.youtube.com/watch?v=n7AkvIi4th4&t=35s).
-- Autodesk Fusion: software de diseño.
-- MakerLab de MakerWorld: generación del modelo con IA.
+También fue importante considerar la separación entre las piezas móviles y el uso de soportes. Ya que al tener soporte las piezas moviles quedaron algo sensiblesa movimientos fragiles o jalones.
 
 
 
