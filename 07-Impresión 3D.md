@@ -82,8 +82,8 @@ Preparé el modelo para imprimirlo en una **Creality CR-10 SE** y en una **Bambu
 # Para la Bambu Lab:
 ![Proceso de impresión](assets/Cubo/BambuLab.jpg)
 # Para la Creality CR-10 SE:
-![Proceso de impresión](aassets/Cubo/Creality.jpg)
-#
+![Proceso de impresión](assets/Cubo/Creality.jpg)
+
 Después de imprimir se retiraron los soportes para revisar el acabado de la figura.
 
 **Observaciones:** [Hubo dificultad al retirar los soportes ya que no se eligio de arból].
