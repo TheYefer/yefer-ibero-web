@@ -43,14 +43,14 @@ Los ejes **X e Y** permitirán seguir el contorno de una figura. El eje **Z** se
 El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones, rebajes y zonas de ensamble antes de fabricar una pieza. La siguiente imagen corresponde a la visualización de un componente en un visor 3D; no representa por sí sola una prueba de impresión terminada.
 
 ![Proceso de impresión]()
-# 3D
-![CNC](assets/img/CNC/CNC(17).jpeg)
-#
-![CNC](assets/img/CNC/CNC(16).jpeg)
-#
-![CNC](assets/img/CNC/CNC(15).jpeg)
-#
-![CNC](assets/img/CNC/CNC(14).jpeg)
+## 3D
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(17).jpeg.jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ 'assets/img/CNC/CNC(16).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ 'assets/img/CNC/CNC(15).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ 'assets/img/CNC/CNC(14).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<figcaption>Proceso y diseño.</figcaption>
+</figure>
 
 ## 2. Materiales y componentes
 
@@ -98,7 +98,7 @@ La estructura utiliza perfiles de aluminio, con un diseño modular que facilita 
 Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
 
 
-![CNC](assets/img/CNC/CNC.jpeg)C
+![CNC](assets/img/CNC/CNC.jpeg)
 # Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
 
 
