@@ -1,19 +1,18 @@
 ---
 layout: default
-title: "09 · CNC con lápiz 3D"
-nav_order: 9
-permalink: /09-cnc/
+title: "CNC"
+nav_order: 8
 ---
 
-# 09 — CNC con lápiz 3D
+## CNC con lápiz 3D
 
 <div class="cnc-tags"><span>Ingeniería en Mecatrónica</span><span>Diseño y fabricación digital</span><span>Proyecto en desarrollo</span></div>
 
 ## Introducción
 
-Este proyecto consiste en el diseño y la construcción progresiva de una **máquina CNC cartesiana de tres ejes (X, Y y Z)**. La propuesta parte de una estructura de perfiles de aluminio y mecanismos de desplazamiento que permiten controlar la posición de una herramienta.
+Este proyecto consiste en el diseño y la construcción de una **CNC de tres ejes (X, Y y Z)**. La propuesta parte de una estructura de perfiles de aluminio y mecanismos de desplazamiento que permiten controlar la posición de una herramienta.
 
-La principal modificación respecto de una CNC de dibujo convencional será **adaptar un lápiz 3D** en lugar de un lápiz común. Así, en vez de trazar únicamente sobre una superficie, la herramienta depositará filamento siguiendo una trayectoria programada para formar capas sucesivas.
+La principal modificación respecto de una CNC de dibujo convencional será **adaptar un lápiz 3D** en lugar de un lápiz común de grafito. Así, en vez de trazar únicamente sobre una superficie, la herramienta depositará filamento siguiendo una trayectoria programada para formar capas sucesivas.
 
 La arquitectura se toma como referencia del siguiente trabajo:
 
@@ -43,11 +42,15 @@ Los ejes **X e Y** permitirán seguir el contorno de una figura. El eje **Z** se
 
 El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones, rebajes y zonas de ensamble antes de fabricar una pieza. La siguiente imagen corresponde a la visualización de un componente en un visor 3D; no representa por sí sola una prueba de impresión terminada.
 
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-01-modelo-stl.jpg' | relative_url }}" alt="Modelo mecánico visualizado en un visor de archivos STL" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-01-modelo-stl.jpg</span></div>
-<figcaption>Vista de un archivo STL en un visor 3D; referencia para revisar la geometría del componente.</figcaption>
-</figure>
+![Proceso de impresión]()
+# 3D
+![CNC](assets/img/CNC/CNC(17).jpeg)
+#
+![CNC](assets/img/CNC/CNC(16).jpeg)
+#
+![CNC](assets/img/CNC/CNC(15).jpeg)
+#
+![CNC](assets/img/CNC/CNC(14).jpeg)
 
 ## 2. Materiales y componentes
 
@@ -66,8 +69,7 @@ Esta lista describe el **sistema planeado**. Las fotografías disponibles docume
 Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las longitudes y la calidad de las uniones influyen en la alineación del bastidor y en el recorrido de sus carros.
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-02-corte-perfiles.jpg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-02-corte-perfiles.jpg</span></div>
+<img src="{{ 'assets/img/CNC/CNC(5).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
 </figure>
 
@@ -89,31 +91,25 @@ Es importante distinguir ambos conceptos: **las guías** restringen la trayector
 
 La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-03-estructura-base.jpg' | relative_url }}" alt="Base de perfiles de aluminio en montaje con varilla roscada y soportes" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-03-estructura-base.jpg</span></div>
-<figcaption>Vista del bastidor y de la disposición inicial del elemento de avance.</figcaption>
-</figure>
+![CNC](assets/img/CNC/CNC.jpeg)
 
 ### Soportes y rodamientos
 
 Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
 
-<figure class="cnc-photo wide">
-<img src="{{ '/assets/img/cnc-04-rodamientos-soportes.jpg' | relative_url }}" alt="Detalle de rodamiento central y bloques de aluminio atornillados a un perfil" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-04-rodamientos-soportes.jpg</span></div>
-<figcaption>Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.</figcaption>
-</figure>
+
+![CNC](assets/img/CNC/CNC.jpeg)C
+# Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
+
 
 ### Carro móvil y ruedas
 
 El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán comprobar la separación, el contacto y la holgura de los componentes para que el desplazamiento sea uniforme.
 
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-05-carro-ruedas.jpg' | relative_url }}" alt="Primer plano del carro con tres ruedas de guiado y soporte claro" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-05-carro-ruedas.jpg</span></div>
-<figcaption>Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.</figcaption>
-</figure>
+
+![CNC](assets/img/CNC/CNC.jpeg)
+# Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.
+
 
 ## 4. Diseño y fabricación de piezas en 3D
 
@@ -121,11 +117,8 @@ Para integrar los mecanismos se necesitan soportes y adaptadores diseñados seg�
 
 La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
 
-<figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-06-impresion-3d.jpg' | relative_url }}" alt="Pantalla de impresora Creality con archivo de base y ruedas cargado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-06-impresion-3d.jpg</span></div>
-<figcaption>Archivo de una pieza mecánica preparado en la impresora 3D.</figcaption>
-</figure>
+![CNC](assets/img/CNC/CNC.jpeg)
+# Archivo de una pieza mecánica preparado en la impresora 3D.
 
 ## 5. Adaptación del lápiz 3D
 
