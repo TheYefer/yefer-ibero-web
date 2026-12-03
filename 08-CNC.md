@@ -219,6 +219,9 @@ Los siguientes pasos serán:
 5. Instalar el lápiz 3D, ajustar la altura de la punta y realizar trayectorias simples.
 6. Evaluar el depósito de filamento y ajustar la separación entre capas.
 7. Registrar resultados y agregar fotografías de las pruebas.
+## Presentación:
+
+[Referencia CNC — Huber Girón](https://canva.link/d5qdsij936vcylk)
 
 ## Conclusión provisional
 
