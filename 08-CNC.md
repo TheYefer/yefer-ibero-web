@@ -223,15 +223,11 @@ Los siguientes pasos serán:
 
 [Referencia CNC — Huber Girón](https://canva.link/d5qdsij936vcylk)
 
-## Conclusión provisional
+## Conclusión 
 
 La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D.
 
-El siguiente objetivo será integrar el control de los tres ejes y adaptar el lápiz 3D para formar figuras mediante trayectorias y capas de filamento. Los resultados de funcionamiento se añadirán una vez que se hayan probado.
 
-**Autor:** Leonardo García Contreras  
-**Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
-**Estado:** proyecto en desarrollo.
 
 <style>
 .cnc-tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 24px}
