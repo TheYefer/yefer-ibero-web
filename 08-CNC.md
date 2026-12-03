@@ -6,9 +6,7 @@ nav_order: 8
 
 ## CNC con lápiz 3D
 
-<div class="cnc-tags"><span>Ingeniería en Mecatrónica</span><span>Diseño y fabricación digital</span><span>Proyecto en desarrollo</span></div>
-
-## Introducción
+# Introducción
 
 Este proyecto consiste en el diseño y la construcción de una **CNC de tres ejes (X, Y y Z)**. La propuesta parte de una estructura de perfiles de aluminio y mecanismos de desplazamiento que permiten controlar la posición de una herramienta.
 
