@@ -46,9 +46,12 @@ El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones,
 ## 3D
 <figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC(17).jpeg.jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+<figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC(16).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+<figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC(15).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<img src="{{ 'assets/img/CNC/CNC(14).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <figcaption>Proceso y diseño.</figcaption>
 </figure>
 
@@ -98,7 +101,7 @@ La estructura utiliza perfiles de aluminio, con un diseño modular que facilita 
 Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
 
 
-![CNC](assets/img/CNC/CNC.jpeg)
+![CNC](assets/img/CNC/CNC(2).jpeg).jpeg)
 # Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
 
 
@@ -107,7 +110,7 @@ Los rodamientos y soportes fijan la posición de las piezas giratorias. Su aline
 El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán comprobar la separación, el contacto y la holgura de los componentes para que el desplazamiento sea uniforme.
 
 
-![CNC](assets/img/CNC/CNC.jpeg)
+![CNC](assets/img/CNC/CNC(10).jpeg)
 # Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.
 
 
@@ -117,7 +120,7 @@ Para integrar los mecanismos se necesitan soportes y adaptadores diseñados seg�
 
 La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
 
-![CNC](assets/img/CNC/CNC.jpeg)
+![CNC](assets/img/CNC/CNC(14).jpeg)
 # Archivo de una pieza mecánica preparado en la impresora 3D.
 
 ## 5. Adaptación del lápiz 3D
@@ -133,8 +136,8 @@ Como punto de partida, se propone una **altura de capa de aproximadamente 1 mm**
 La siguiente imagen muestra un modelo tridimensional adicional compartido para la etapa de adaptación de la herramienta. Esta referencia visual permite estudiar su geometría antes de decidir cómo fijar el lápiz 3D al carro del eje Z. **Todavía se requiere comprobar el ajuste con las dimensiones reales del lápiz y del soporte.**
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/impresion3d/image-1794968722488.jpg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
-<div class="placeholder"><strong>Imagen pendiente de subir</strong><span>image-1794968722488.jpg</span></div>
+<img src="{{ 'assets/img/CNC/CNC(17).jpeg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><span>image-1794968722488.jpg</span></div>
 <figcaption>Referencia digital del diseño asociado a la adaptación de la herramienta. El soporte definitivo se validará sobre la máquina.</figcaption>
 </figure>
 
@@ -143,7 +146,7 @@ La siguiente imagen muestra un modelo tridimensional adicional compartido para l
 La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. La integración definitiva del lápiz 3D y la conexión del sistema de control permanecen por documentar.
 
 <figure class="cnc-photo">
-<img src="{{ '/assets/img/cnc-07-ensamble-actual.jpg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
 <figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
 </figure>

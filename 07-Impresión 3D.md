@@ -80,9 +80,9 @@ Preparé el modelo para imprimirlo en una **Creality CR-10 SE** y en una **Bambu
 | Tiempo de impresión | 2 Horas | 1 Hora| 
 
 # Para la Bambu Lab:
-![Proceso de impresión](assets/img/07-impresion3d/creailtylabmario.jpeg)
+![Proceso de impresión](assets/Cubo/BambuLab.jpg)
 # Para la Creality CR-10 SE:
-![Proceso de impresión](assets/img/07-impresion3d/creailtylabmario.jpeg)
+![Proceso de impresión](aassets/Cubo/Creality.jpg)
 #
 Después de imprimir se retiraron los soportes para revisar el acabado de la figura.
 
