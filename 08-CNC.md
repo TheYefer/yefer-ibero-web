@@ -94,14 +94,20 @@ Es importante distinguir ambos conceptos: **las guías** restringen la trayector
 
 La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
-![CNC](assets/img/CNC/CNC.jpeg)
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC.jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
 
 ### Soportes y rodamientos
 
 Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
 
 
-![CNC](assets/img/CNC/CNC(2).jpeg).jpeg)
+
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+
 # Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
 
 
@@ -110,7 +116,10 @@ Los rodamientos y soportes fijan la posición de las piezas giratorias. Su aline
 El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán comprobar la separación, el contacto y la holgura de los componentes para que el desplazamiento sea uniforme.
 
 
-![CNC](assets/img/CNC/CNC(10).jpeg)
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(10).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+
 # Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.
 
 
@@ -120,7 +129,10 @@ Para integrar los mecanismos se necesitan soportes y adaptadores diseñados seg�
 
 La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
 
-![CNC](assets/img/CNC/CNC(14).jpeg)
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(14).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+
 # Archivo de una pieza mecánica preparado en la impresora 3D.
 
 ## 5. Adaptación del lápiz 3D
