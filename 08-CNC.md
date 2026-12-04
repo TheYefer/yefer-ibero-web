@@ -80,7 +80,7 @@ Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las
 <figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
 </figure>
 
-### Materiales pendientes de fotografiar
+### Materiales
 
 Los materiales fueron los siguientes:
 
