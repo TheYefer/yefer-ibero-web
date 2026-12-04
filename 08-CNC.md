@@ -184,7 +184,7 @@ Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limita
 El sistema de control se desarrollará mediante **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
 
 <figure class="cnc-photo">
-<img src="{{ 'aassets/img/CNC/videos/CNCvideo(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="{{ 'assets/img/CNC/videos/CNCvideo(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><strong>Fotografía</strong><span>assets/img/CNC/videos/CNCvideo(2).jpeg</span></div>
 </figure>
 
