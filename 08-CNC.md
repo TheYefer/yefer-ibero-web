@@ -18,6 +18,12 @@ La arquitectura se toma como referencia del siguiente trabajo:
 
 <div class="cnc-section-note"><strong>Estado actual:</strong> se dispone de evidencias del diseño de piezas, preparación de perfiles, soportes y montaje de la estructura. La adaptación definitiva del lápiz 3D, la configuración de control y las pruebas completas de impresión se documentarán cuando se realicen.</div>
 
+## Presentación:
+
+La presentación de la CNC:
+[Referencia CNC](https://canva.link/d5qdsij936vcylk)
+
+Esta presentación muestra la idea principal de la CNC con el lapiz 3D
 ## 1. Arquitectura de la CNC
 
 La máquina está planteada con **tres movimientos lineales independientes**, que después se coordinan mediante instrucciones de control:
@@ -76,7 +82,10 @@ Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las
 
 ### Materiales pendientes de fotografiar
 
-Se añadirán imágenes individuales del Arduino UNO, la CNC Shield V3, los drivers, los motores y el lápiz 3D, cuando estén disponibles.
+Los materiales fueron los siguientes:
+
+![Figura 3 — GitHub](assets/img/CNC/videos/WhatsApp Image 2026-11-01 at 10.51.05.jpeg)
+
 
 ## 3. Sistema mecánico
 
@@ -90,7 +99,7 @@ Es importante distinguir ambos conceptos: **las guías** restringen la trayector
 
 ### Base y estructura de aluminio
 
-La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
+La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base mantiene la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
 <figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC.jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
@@ -125,30 +134,27 @@ El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán compro
 
 Para integrar los mecanismos se necesitan soportes y adaptadores diseñados según el espacio y las perforaciones disponibles. La impresión 3D permite fabricar estas piezas y modificar su geometría si el primer ajuste no resulta adecuado.
 
-La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
-
 <figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC(14).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 
-# Archivo de una pieza mecánica preparado en la impresora 3D.
 
 ## 5. Adaptación del lápiz 3D
 
-La modificación central del proyecto consiste en **sustituir el lápiz convencional por un lápiz 3D sujeto al eje Z**. El soporte deberá mantener la herramienta estable y permitir que la punta alcance la superficie de trabajo sin interferir con los demás componentes.
+La modificación central del proyecto consiste en **sustituir el lápiz convencional por un lápiz 3D sujeto al eje Z**. El soporte mantiene la herramienta estable y permite que la punta alcance la superficie de trabajo sin interferir con los demás componentes.
 
-A diferencia de un lápiz ordinario, el lápiz 3D **deposita filamento**. Por ello será necesario relacionar la velocidad de avance de X e Y con la velocidad de salida del material, la altura de la punta y el tiempo de enfriamiento.
+A diferencia de un lápiz ordinario, el lápiz 3D **deposita filamento**. Para ello fue necesario relacionar la velocidad de avance de 'X' y 'Y' con la velocidad de salida del material, la altura de la punta y el tiempo de enfriamiento.
 
-Como punto de partida, se propone una **altura de capa de aproximadamente 1 mm**. Al terminar la trayectoria de una capa, el eje Z subiría esa distancia antes de comenzar la siguiente. Este valor es una **meta inicial de prueba**, no un parámetro validado: puede necesitar ajustes según el lápiz, el tipo de filamento y el diámetro del material depositado.
+Como punto de partida, se propuso una **altura de capa de aproximadamente 3 mm**. Al terminar la trayectoria de una capa, el eje Z subiría esa distancia antes de comenzar la siguiente. Este valor es una **meta inicial de prueba**, no un parámetro validado: puede necesitar ajustes según el lápiz, el tipo de filamento y el diámetro del material depositado.
 
 ### Modelo digital asociado al soporte del lápiz 3D
 
-La siguiente imagen muestra un modelo tridimensional adicional compartido para la etapa de adaptación de la herramienta. Esta referencia visual permite estudiar su geometría antes de decidir cómo fijar el lápiz 3D al carro del eje Z. **Todavía se requiere comprobar el ajuste con las dimensiones reales del lápiz y del soporte.**
+La siguiente imagen muestra un modelo tridimensional. 
 
 <figure class="cnc-photo">
 <img src="{{ 'assets/img/CNC/CNC(17).jpeg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><span>image-1794968722488.jpg</span></div>
-<figcaption>Referencia digital del diseño asociado a la adaptación de la herramienta. El soporte definitivo se validará sobre la máquina.</figcaption>
+<figcaption>Rmáquina.</figcaption>
 </figure>
 
 ### Ensamble de la estructura superior
@@ -177,6 +183,12 @@ Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limita
 
 El sistema de control se desarrollará mediante **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
 
+<figure class="cnc-photo">
+<img src="{{ 'aassets/img/CNC/videos/CNCvideo(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía</strong><span>assets/img/CNC/videos/CNCvideo(2).jpeg</span></div>
+</figure>
+
+
 ### 7.1 Arduino IDE
 
 Arduino IDE sirve para cargar el firmware en el Arduino UNO. El procedimiento previsto es:
@@ -204,28 +216,36 @@ Entre los parámetros que será necesario configurar están los **pasos por mil�
 - Ajustar parámetros de funcionamiento.
 - Cargar y ejecutar archivos G-code con las trayectorias previstas.
 
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/videos/CNCvideo(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
+</figure>
+
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/videos/CNCvideo(1).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
+</figure>
+
 Antes de ejecutar una figura completa se harán desplazamientos cortos de prueba, con la herramienta retirada o asegurada, para verificar que los movimientos sean correctos.
 
-## 8. Pruebas y resultados pendientes
+## 8. Pruebas y resultados 
 
-Las fotografías muestran avances concretos en la **fabricación y el ensamble mecánico**, pero no bastan para afirmar que el control automático o la impresión multicapa ya se hayan completado.
+Se hicieron varias pruebas de codigos y funcionamientos de la CNC para comprobar que todo estuviese correctamente, dando el resultado del siguienbte video:
 
-Los siguientes pasos serán:
+<video muted controls width="600">
+  <source src="{{ 'assets/img/CNC/videos/CNCvideo(2).mp4' | relative_url }}" type="video/mp4">
+</video>
 
-1. Verificar el alineamiento de perfiles, guías y soportes.
-2. Revisar el movimiento de los carros y la transmisión de cada eje.
-3. Conectar y probar los motores con la CNC Shield y los drivers.
-4. Configurar GRBL y validar desplazamientos conocidos.
-5. Instalar el lápiz 3D, ajustar la altura de la punta y realizar trayectorias simples.
-6. Evaluar el depósito de filamento y ajustar la separación entre capas.
-7. Registrar resultados y agregar fotografías de las pruebas.
-## Presentación:
+# --------------------------
 
-[Referencia CNC — Huber Girón](https://canva.link/d5qdsij936vcylk)
+<video muted controls width="600">
+  <source src="{{ 'assets/img/CNC/videos/CNCvideo(1).mp4' | relative_url }}" type="video/mp4">
+</video>
+
 
 ## Conclusión 
 
-La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D.
+La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D. Aunque hubieron muchos conflictos dentro del equipo, el proyecto se pudo sacar adelante a pesar de las adversidades.
 
 
 
