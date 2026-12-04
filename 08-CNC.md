@@ -236,7 +236,7 @@ Se hicieron varias pruebas de codigos y funcionamientos de la CNC para comprobar
   <source src="{{ 'assets/img/CNC/videos/CNCvideo(2).mp4' | relative_url }}" type="video/mp4">
 </video>
 
-# --------------------------
+# -------------------------------------------------
 
 <video muted controls width="600">
   <source src="{{ 'assets/img/CNC/videos/CNCvideo(1).mp4' | relative_url }}" type="video/mp4">
